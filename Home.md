@@ -12,3 +12,4 @@
 * Moby Dick the Shark
 * Demonslayer XCOM Knights
 * Lich Adventure
+* Davos the Gnome
