@@ -2,6 +2,7 @@
 * Noir
 * The House
 * Time Rex
+* Minotaur and the Labyrinth
 * Star Kittens
 * The Prince
 * Artificial Intelligence
