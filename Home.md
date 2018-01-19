@@ -15,3 +15,4 @@
 * Lich Adventure
 * Davos the Gnome
 * Hummingbird Swordfighter
+* Crab Shooter
