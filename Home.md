@@ -13,3 +13,4 @@
 * Demonslayer XCOM Knights
 * Lich Adventure
 * Davos the Gnome
+* Hummingbird Swordfighter
